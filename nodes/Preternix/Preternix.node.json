@@ -1,0 +1,35 @@
+{
+	"node": "n8n-nodes-preternix.preternix",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Sales", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.apify.com/platform/integrations/api#api-token"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://preternix.com"
+			}
+		]
+	},
+	"alias": [
+		"Apify",
+		"Scraper",
+		"Leads",
+		"Google Maps",
+		"Google Search",
+		"Instagram",
+		"Reels",
+		"TikTok",
+		"YouTube",
+		"Transcripts",
+		"Reddit",
+		"LinkedIn Jobs",
+		"Meta Ads",
+		"Facebook Ads",
+		"Amazon"
+	]
+}

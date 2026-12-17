@@ -1,0 +1,74 @@
+{
+  "name": "n8n-nodes-preternix",
+  "version": "1.0.0",
+  "description": "Run 12 Apify operations in n8n, from Google Maps searches to YouTube transcripts. Set a spend cap per input item and choose which fields to return.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "preternix",
+    "apify",
+    "scraper",
+    "google-maps",
+    "google-search",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "reddit",
+    "linkedin-jobs",
+    "meta-ads",
+    "amazon",
+    "leads"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DeepMine-Research/n8n-nodes-preternix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DeepMine-Research/n8n-nodes-preternix/issues"
+  },
+  "homepage": "https://preternix.com",
+  "author": {
+    "name": "Preternix",
+    "email": "noreply@preternix.com"
+  },
+  "engines": {
+    "node": ">=20.15"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc -p tsconfig.json && node scripts/copy-assets.mjs",
+    "dev": "tsc -p tsconfig.json --watch",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "verify:live": "npm run build && node scripts/verify-live.mjs",
+    "update:snapshot": "npm run build && node scripts/verify-live.mjs --write && npm run build",
+    "prepack": "npm run build",
+    "prepublishOnly": "node -e \"console.error('Publishing is locked. Release n8n-nodes-preternix only through the reviewed release step.'); process.exit(1)\""
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/PreternixApifyApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Preternix/Preternix.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.4.1",
+    "@types/node": "22.20.8",
+    "ajv": "8.20.0",
+    "eslint": "9.29.0",
+    "n8n-workflow": "2.49.7",
+    "typescript": "5.9.3"
+  }
+}
