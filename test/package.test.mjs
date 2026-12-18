@@ -23,7 +23,7 @@ test('package.json follows the n8n community node layout', () => {
 	for (const script of ['build', 'test', 'lint', 'verify:live']) assert.ok(pkg.scripts[script], `missing ${script} script`);
 	assert.equal(pkg.dependencies, undefined, 'community nodes must have no runtime dependencies');
 	assert.deepEqual(pkg.peerDependencies, { 'n8n-workflow': '*' });
-	assert.deepEqual(pkg.author, { name: 'Preternix', email: 'noreply@preternix.com' });
+	assert.deepEqual(pkg.author, { name: 'Preternix', email: 'team@preternix.com' });
 	assert.match(pkg.scripts.prepublishOnly, /process\.exit\(1\)/, 'npm publish must stay locked');
 });
 
@@ -160,7 +160,7 @@ function files(dir) {
 const DASHES = new RegExp('[\\u2013\\u2014]');
 const PUBLISHER = new RegExp(`${'deep'}${'mine'}(?!/)`, 'i');
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
-const ALLOWED_EMAILS = new Set(['noreply@preternix.com', 'enterprise@preternix.com']);
+const ALLOWED_EMAILS = new Set(['team@preternix.com', 'enterprise@preternix.com']);
 const LOCAL_PATH = new RegExp([['/ho', 'me/'], ['/Us', 'ers/'], ['[A-Z]:\\\\', 'Users']].map((parts) => parts.join('')).join('|'));
 
 test('zero em dashes, zero publisher prose, zero personal emails or paths', () => {
