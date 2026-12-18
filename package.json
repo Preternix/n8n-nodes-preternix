@@ -22,10 +22,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DeepMine-Research/n8n-nodes-preternix.git"
+    "url": "git+https://github.com/Preternix/n8n-nodes-preternix.git"
   },
   "bugs": {
-    "url": "https://github.com/DeepMine-Research/n8n-nodes-preternix/issues"
+    "url": "https://github.com/Preternix/n8n-nodes-preternix/issues"
   },
   "homepage": "https://preternix.com",
   "author": {
