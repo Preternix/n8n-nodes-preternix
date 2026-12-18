@@ -48,7 +48,7 @@
     "verify:live": "npm run build && node scripts/verify-live.mjs",
     "update:snapshot": "npm run build && node scripts/verify-live.mjs --write && npm run build",
     "prepack": "npm run build",
-    "prepublishOnly": "node -e \"console.error('Publishing is locked. Release n8n-nodes-preternix only through the reviewed release step.'); process.exit(1)\""
+    "prepublishOnly": "node -e \"if (process.env.GITHUB_ACTIONS === 'true' && (process.env.GITHUB_WORKFLOW_REF || '').includes('/.github/workflows/publish.yml@')) process.exit(0); console.error('Publishing is locked. Release n8n-nodes-preternix only through .github/workflows/publish.yml (push a v* tag).'); process.exit(1)\""
   },
   "n8n": {
     "n8nNodesApiVersion": 1,

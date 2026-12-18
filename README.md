@@ -90,7 +90,7 @@ npm run verify:live  # public, read-only Apify API checks by Actor ID: Store nam
 npm pack --dry-run   # the published tarball holds dist/ only
 ```
 
-`npm run update:snapshot` refreshes the saved Actor prices and fields after a reviewed live change. Publishing is locked in `prepublishOnly` until the release step is approved.
+`npm run update:snapshot` refreshes the saved Actor prices and fields after a reviewed live change. Publishing is locked in `prepublishOnly`: only the `.github/workflows/publish.yml` GitHub Actions workflow can publish, through npm trusted publishing (OIDC, no token). It runs when a `v*` tag matching the package version is pushed.
 
 ## License
 
