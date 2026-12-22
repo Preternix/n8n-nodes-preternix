@@ -27,9 +27,9 @@ Connect **Manual Trigger** to **Preternix**. Select your credential, then **Goog
 | Google Maps | Search Places | Search For, Location | Minimum Rating, Only With Email | 10 / 100 | $0.07 / $0.05 |
 | Google Search | Search | Search For | Country, Language, Site, Posted Within | 10 / 100 | $0.18 / $0.12 |
 | Instagram | Search Reels | Search For | Sort By, Posted Within, Minimum Plays, Include Transcript | 10 / 100 | $0.65 / $0.49 |
-| Instagram | Scrape Profiles, Posts or Comments | Targets, Return | Posted After | 10 / 100 | $0.12 / $0.09 |
-| TikTok | Search Videos | Search For | Sort By, Posted Within, Minimum Views, Include Transcript | 10 / 100 | $0.24 / $0.17 |
-| TikTok | Scrape Profiles or Hashtags | Targets | Posted After | 10 / 100 | $0.25 / $0.19 |
+| Instagram | Scrape Profiles, Posts or Comments | Targets, Return | Posted After | 10 / 100 | $0.08 / $0.08 |
+| TikTok | Search Videos | Search For | Sort By, Posted Within, Minimum Views, Include Transcript | 10 / 100 | $0.15 / $0.12 |
+| TikTok | Scrape Profiles or Hashtags | Targets | Posted After | 10 / 100 | $0.17 / $0.15 |
 | YouTube | Scrape Videos | Search For, URLs, Content Type | Sort By, Posted After | 10 / 100 | $0.25 / $0.19 |
 | YouTube | Get Transcripts | URLs, Search For | Language | 5 / 25 | $0.39 / $0.29 |
 | Reddit | Search Posts | Search For, Subreddit | Sort By, Posted Within | 10 / 100 | $0.07 / $0.05 |
@@ -37,7 +37,7 @@ Connect **Manual Trigger** to **Preternix**. Select your credential, then **Goog
 | Meta Ads | Search Ads | Search For, Advertiser | Country, Ad Status | 10 / 100 | $0.13 / $0.10 |
 | Amazon | Get Products | Search For, URLs, ASINs | Marketplace | 10 / 100 | $0.25 / $0.19 |
 
-Prices come from the Apify Store API on December 17, 2026, and include every feature listed (transcripts and LinkedIn company details too). The Store page of each Actor has the current price.
+Prices come from the Apify Store API on December 21, 2026, and include every feature listed (transcripts and LinkedIn company details too). The Store page of each Actor has the current price.
 
 List fields (Targets, URLs, ASINs) take entries separated by commas, spaces or new lines, or an array from an expression. Commas inside URLs are kept.
 

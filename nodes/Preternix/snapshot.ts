@@ -358,9 +358,9 @@ export const snapshot: Record<string, ActorSnapshot> = {
 	'deepmine/instagram-scraper': {
 		id: 'wUmOKV5HV0IaQ4r4d',
 		title: 'Instagram Scraper',
-		freeUsd: 0.00012,
-		businessUsd: 0.00009,
-		effectiveAt: '2026-12-17T01:11:02.000Z',
+		freeUsd: 0.00008,
+		businessUsd: 0.00008,
+		effectiveAt: '2026-12-19T02:05:16.000Z',
 		inputFields: [
 			'addParentData',
 			'directUrls',
@@ -585,9 +585,9 @@ export const snapshot: Record<string, ActorSnapshot> = {
 	'deepmine/tiktok-search-api': {
 		id: '1SpIR6vF0cL8oUfaU',
 		title: 'TikTok Search API & Scraper: Video Search by Keyword',
-		freeUsd: 0.00024,
-		businessUsd: 0.00017,
-		effectiveAt: '2026-12-13T17:38:51.000Z',
+		freeUsd: 0.00015,
+		businessUsd: 0.00012,
+		effectiveAt: '2026-12-21T20:24:33.000Z',
 		inputFields: [
 			'commentsPerPost',
 			'datePosted',
@@ -717,9 +717,9 @@ export const snapshot: Record<string, ActorSnapshot> = {
 	'deepmine/tiktok-scraper': {
 		id: 'vWLDh80tLmggRWba3',
 		title: 'TikTok Scraper',
-		freeUsd: 0.00025,
-		businessUsd: 0.00019,
-		effectiveAt: '2026-12-13T17:38:52.000Z',
+		freeUsd: 0.00017,
+		businessUsd: 0.00015,
+		effectiveAt: '2026-12-19T17:42:23.000Z',
 		inputFields: [
 			'continueFromLastRun',
 			'datePosted',
