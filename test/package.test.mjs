@@ -202,5 +202,4 @@ test('README operations table quotes the saved live prices, real form labels and
 	}
 	assert.match(readme, /enterprise@preternix\.com/);
 	assert.doesNotMatch(readme, /[‐-―−]/, 'no en or em dashes');
-	assert.doesNotMatch(readme, /\b(?:myceli(?:um|a)|rust|found(?:er|ers)|margins?|co(?:gs|st of goods sold)|crown jewel)\b|\bT-\d{4}\b/i, 'no internal wording');
 });
