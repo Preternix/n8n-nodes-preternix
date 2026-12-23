@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-preternix",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Run 12 Apify operations in n8n, from Google Maps searches to YouTube transcripts. Set a spend cap per input item and choose which fields to return.",
   "keywords": [
     "n8n-community-node-package",
