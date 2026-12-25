@@ -2,6 +2,8 @@
 
 # n8n-nodes-preternix
 
+## Switch from Compass, Clockworks, Streamers or Apify in 10 seconds
+
 **5x to 30x cheaper on the eight jobs below. $0 start fee. No login or cookies for the sites.** Swap one HTTP Request or Apify node for one Preternix node:
 
 | Job | You use today | Node operation | Starter | Business | Cheaper |
@@ -15,7 +17,7 @@
 | Reddit posts | `automation-lab/reddit-scraper` | Reddit, Search Posts | $1.00 to **$0.07** | $0.60 to **$0.05** | **12x** |
 | Amazon products | `junglee/Amazon-crawler` | Amazon, Get Products | $4.00 to **$0.25** | $3.00 to **$0.19** | **15x** |
 
-USD per 1,000 results, Apify Store list prices checked December 22, 2026. "Cheaper" is the smallest gap over the Free, Starter, Scale and Business plans, rounded down, before start fees and add-ons.
+USD per 1,000 results, Apify Store list prices checked December 24, 2026. "Cheaper" is the smallest gap over the Free, Starter, Scale and Business plans, rounded down, before start fees and add-ons.
 
 Search Google Maps, collect social posts or fetch YouTube transcripts with one n8n node. Select one of 12 operations, set a spend cap and choose the columns you need. Each incoming item starts a separate run on your Apify account.
 
@@ -52,7 +54,7 @@ Connect **Manual Trigger** to **Preternix**. Select your credential, then **Goog
 | Meta Ads | Search Ads | Search For, Advertiser | Country, Ad Status | 10 / 100 | $0.13 / $0.10 |
 | Amazon | Get Products | Search For, URLs, ASINs | Marketplace | 10 / 100 | $0.25 / $0.19 |
 
-Prices come from the Apify Store API on December 22, 2026, and include every feature listed (transcripts and LinkedIn company details too). The Store page of each Actor has the current price.
+Prices come from the Apify Store API on December 24, 2026, and include every feature listed (transcripts and LinkedIn company details too). The Store page of each Actor has the current price.
 
 List fields (Targets, URLs, ASINs) take entries separated by commas, spaces or new lines, or an array from an expression. Commas inside URLs are kept.
 
